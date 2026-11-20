@@ -1,13 +1,13 @@
 ---
 name: atlas-refacciones-laptop
-description: Identifica y cotiza baterías internas y displays de laptops HP, Dell, Lenovo, ASUS, Acer y otras marcas. Busca variantes OEM, FRU, Spare, DP/N y genéricos verificables en varias fuentes, incluyendo Mercado Libre, eBay, AlterCo, Nojomo y BlissComputers. Usa esta habilidad aunque el usuario solo dé un código o el modelo del equipo.
+description: Identifica y cotiza baterías internas, displays y cargadores de laptops HP, Dell, Lenovo, ASUS, Acer y otras marcas. Busca variantes OEM, FRU, Spare, DP/N y genéricos verificables en varias fuentes, incluyendo Mercado Libre, eBay, AlterCo, Nojomo y BlissComputers. Usa esta habilidad aunque el usuario solo dé un código o el modelo del equipo.
 ---
 
 # Atlas Repuestos
 
 ## 1. Identifica y cruza los números
 
-- Empieza con lo que dieron: código de panel o batería, FRU/Spare/DP/N, etiqueta o modelo de laptop. Busca el código exacto entre comillas, con y sin prefijos de repuesto (p. ej. Dell 0), sin borrar sufijos/revisiones. Si solo hay modelo del equipo, abre el manual de servicio, catálogo OEM y opciones de la variante; devuelve los repuestos posibles y qué cambia entre ellos. No frenes la búsqueda para pedir más datos hasta agotar evidencia útil.
+- Empieza con lo que dieron: código de panel, batería o cargador, FRU/Spare/DP/N, etiqueta o modelo de laptop. Busca el código exacto entre comillas, con y sin prefijos de repuesto (p. ej. Dell 0), sin borrar sufijos/revisiones. Si solo hay modelo del equipo, abre el manual de servicio, catálogo OEM y opciones de la variante; devuelve los repuestos posibles y qué cambia entre ellos. No frenes la búsqueda para pedir más datos hasta agotar evidencia útil.
 - Separa el modelo impreso, identificador EDID, número OEM de servicio, ensamble completo, código del fabricante del componente y SKU de vendedor. Localiza variantes en varias fuentes: OEM y fabricante primero; distribuidores especializados, fichas de panel y fotos de etiquetas para descubrir o contrastar. Lee cada ficha o anuncio directamente; dos listados clonados no cuentan como dos pruebas. Usa [rutas y criterios](references/fuentes.md).
 - Etiqueta cada coincidencia: **exacta**, **variante OEM documentada**, **genérica compatible verificada** o **candidata sin confirmar**. Una variante OEM disponible para la misma familia no necesariamente cabe en la misma unidad. Si hay varias, indica qué etiqueta, submodelo o configuración las distingue. No declares compatibilidad solo por un título, foto genérica o sufijo parecido.
 
@@ -16,6 +16,12 @@ description: Identifica y cotiza baterías internas y displays de laptops HP, De
 - **Batería:** Confirma Wh, voltaje nominal, número de celdas, conector y cable (posición, longitud y pines cuando se documenten), forma, fijaciones, y si el equipo/BIOS distingue variantes. Separa especificación de la pieza original de la del genérico. No recomiendes intercambiar tensiones o capacidades ni una batería usada, reconstruida, hinchada o de origen impreciso como si fuera nueva. Para genérico, exige referencia exacta y características o equivalencia verificable; si faltan, marca pendiente.
 - **Display:** Confirma diagonal, resolución y aspecto, Hz, táctil o no, tecnología, brillo y color cuando se documenten. Verifica eDP/LVDS, número y posición/orientación de pines y formato del conector, carriles cuando importen, grosor, dimensiones y orejas/soportes. Distingue panel desnudo de conjunto completo con tapa, cable o digitalizador. No asumas que todos los 30/40 pines son iguales ni que un sufijo vecino es intercambiable. Advierte cuando un sustituto pierda brillo, color, frecuencia o tacto.
 - Si persiste una duda que afecta la compra, pide el dato mínimo: submodelo exacto, foto legible de la etiqueta del repuesto o posición de conector/soportes. No pidas número de serie ni Service Tag en el chat si no hace falta; si el portal OEM necesita ese dato, explica cómo verificarlo privadamente.
+
+### Cargadores por marca y modelo
+
+- Busca por marca y modelo exacto de la laptop, además del modelo de adaptador si se dio. Si solo hay marca, identifica las familias y solicita el modelo antes de recomendar una pieza; no asumas un cargador universal. Consulta ficha o manual OEM y enlaza cada **N/P del cargador** confirmado, incluidos FRU, Spare o DP/N cuando corresponda. Distingue alternativas de fábrica según configuración, número impreso del adaptador, SKU de vendedor y N/P del cable de corriente.
+- Verifica tipo y tamaño del conector, polaridad y pin de identificación si aplican; confirma voltaje de salida, amperaje, potencia requerida y alimentación. Para USB-C confirma puerto de carga, Power Delivery, perfil de voltaje/corriente y capacidad del cable; no supongas que cualquier USB-C o cualquier adaptador con los mismos watts sirve. Si cambia el conector o falta un perfil, no lo recomiendes. Para originales y genéricos verificados, separa potencia nominal del adaptador y lo que el equipo realmente admite.
+- Cita siempre el N/P en la sección de variantes para cargadores, con fuente directa; si no se confirma, dilo. Mantén la línea para cotización sin N/P salvo que el usuario pida expresamente incluirlo ahí.
 
 ### Variantes de display para buscar en AliExpress
 
